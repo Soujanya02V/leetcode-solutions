@@ -1,11 +1,10 @@
 class Solution {
 public:
     bool isPowerOfFour(int n) {
-        long long mul = 1;
-        for(int i =0;i<31;i++){
-            if(n == mul) return true;
-            mul *= 4;
-        }
-        return false;
+        
+        if(n<= 0)return false;
+        if(n == 1) return true;
+        if (n % 4 != 0) return false;
+       return  isPowerOfFour(n/4);
     }
 };
