@@ -7,6 +7,7 @@ public:
             if(nums[i] == target) 
             idx = i;
             
+            
         }
         return idx;
         
